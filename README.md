@@ -4,13 +4,25 @@ An endless, physics-based defense game for the OBcade, developed in Godot with O
 
 The visual identity is still in design: “balls” and “tower” are placeholders. Oreet leads the creative direction for the entities, target and world. The team will agree on gameplay rules, visuals and interface before implementation.
 
-## Development plan
+## Development hierarchy
 
-- **Design:** define gameplay, drawing and ink rules, visual identity and interface (#2–#4).
-- **Implement:** build physics, drawing, ink, endless spawning and integrate artwork and UI (#5–#9).
-- **Debug:** test physics, gameplay, performance and usability; fix and verify bugs (#10–#12).
+Work is organized into three **parent issues**, one for each development phase. Individual work items are **child issues** linked from their parent and back to it. The `[PARENT]` and `[CHILD]` prefixes make the hierarchy visible in the issue list.
 
-The initial planning decision is recorded in #1. These are planned features, not a claim that the prototype is complete.
+| Phase | Parent issue | Child issues |
+|---|---|---|
+| 1 — Design | [#15 — Design](https://github.com/Yang-128/Towerdefense-2026/issues/15) | [#2 Gameplay rules](https://github.com/Yang-128/Towerdefense-2026/issues/2), [#3 Visual direction](https://github.com/Yang-128/Towerdefense-2026/issues/3), [#4 Drawing and ink experience](https://github.com/Yang-128/Towerdefense-2026/issues/4) |
+| 2 — Implementation | [#16 — Implementation](https://github.com/Yang-128/Towerdefense-2026/issues/16) | [#5 Physics and entities](https://github.com/Yang-128/Towerdefense-2026/issues/5), [#6 Drawing and barriers](https://github.com/Yang-128/Towerdefense-2026/issues/6), [#7 Ink system](https://github.com/Yang-128/Towerdefense-2026/issues/7), [#8 Spawning and difficulty](https://github.com/Yang-128/Towerdefense-2026/issues/8), [#9 Visual assets and UI](https://github.com/Yang-128/Towerdefense-2026/issues/9), [#14 Responsive portrait scaling](https://github.com/Yang-128/Towerdefense-2026/issues/14) |
+| 3 — Debugging and validation | [#17 — Debugging](https://github.com/Yang-128/Towerdefense-2026/issues/17) | [#10 Gameplay and physics tests](https://github.com/Yang-128/Towerdefense-2026/issues/10), [#11 Performance and bug fixing](https://github.com/Yang-128/Towerdefense-2026/issues/11), [#12 Final playtesting](https://github.com/Yang-128/Towerdefense-2026/issues/12) |
+
+### Phase completion procedure
+
+1. Work on child issues individually, using a focused branch and pull request where code changes are involved.
+2. A child issue is closed only after its deliverables are complete, relevant evidence or test results are recorded, and its pull request is merged when applicable.
+3. The parent issue remains open while any child issue is open.
+4. Close a phase parent only after **all** its child issues are closed and the parent's definition of done is satisfied.
+5. Do not start treating the next phase as complete until its own parent and child issues have passed the same process.
+
+Issue #1 records the original planning decision. The parent issues are the phase-level source of truth; child issues are the actionable tasks.
 
 ## Assignment requirements
 
