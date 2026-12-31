@@ -20,7 +20,11 @@ The initial planning decision is recorded in #1. These are planned features, not
 | Fork the teacher's project | Start from [Mr. Laird's example](https://github.com/jeffaroundtheworld/Towerdefense-2026/); retain the Godot project as the foundation. |
 | Invite teacher | Invite `teachermanjeff` as a collaborator; verify the invitation in repository settings. |
 | Plan and track work | Use [issues](https://github.com/Yang-128/Towerdefense-2026/issues) for planning, design, implementation and debugging. |
-| Portrait OBcade/phone | Configure Godot's viewport and window for portrait play; verify the exact dimensions against the assignment image and test on the target display. |
+| Portrait OBcade/phone | Configure Godot's viewport and window for portrait play; use responsive portrait scaling, with 1080 × 1920 (9:16) as a provisional reference rather than a fixed resolution. Verify the assignment and OBcade dimensions and test on the target display ([#14](https://github.com/Yang-128/Towerdefense-2026/issues/14)). |
+
+## Responsive display design
+
+The game is planned to scale across portrait screen sizes, with the OBcade as the primary target. Use Godot viewport stretching and anchored UI; keep drawing input and physics in the same coordinate space. Place the target and spawn boundaries relative to the playable area. Test readability, clipping and gameplay at phone and OBcade sizes. The 1080 × 1920 reference is provisional, not a verified hardware requirement. Implementation and validation are tracked in [#14](https://github.com/Yang-128/Towerdefense-2026/issues/14).
 
 ## Rubric goals
 
